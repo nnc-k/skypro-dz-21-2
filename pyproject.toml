@@ -1,0 +1,29 @@
+[project]
+name = "dz-21-2"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "nancy k",email = "katkova.a1997@gmail.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 119
+target-version = ["py314"]
+
+[tool.isort]
+profile = "black"
+line_length = 119
+known_first_party = ["server"]
+
+[tool.mypy]
+python_version = "3.14"
+ignore_missing_imports = true
+warn_unused_ignores = true
